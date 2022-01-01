@@ -1,0 +1,4 @@
+|Sl.no|IDEA|Working|Components|Link|Name&Roll.no|
+|-----|----|-------|----------|----|------------|
+|1|Smart Trash Bin|This device is sensor based and cap of can not open when the hand is above the sensor and will close some time after you remove your hand|range sensor,servo,batteryholder,box, resistor, highly recommend electrolytic capactor,arduinonano,USB cables,wires ,adapter|https://youtu.be/KHysNei2bq8|Mallikarjun J K-250|
+|2|Solar Trash Can|The solar panel is mounted on every bin and sunlight is collected and is converted into energy in the battery once it fully charged it works upto 4 weeks. most importantly it can reduce operational costs of waste upto 80%|solar panel,wires, bin USB cables|https://youtu.be/EB68M2SRL1o|Mallikarjun J K-250
