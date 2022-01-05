@@ -1,5 +1,5 @@
-|SL.NO|PROJECT/IDEA|FUNCTION/WORKING|COMPONENTS|LINK/CITE|TEAM MEMBER ROLL NUMBER & NAME|
-|-----|------------|----------------|----------|---------|------------------------------|
+|SL.NO|PROJECT/IDEA|FUNCTION/WORKING/MECHANISM|COMPONENTS|LINK/CITE|TEAM MEMBER ROLL NUMBER & NAME|
+|-----|------------|--------------------------|----------|---------|------------------------------|
 |1|Smart garbage monitoring system using internet of things [IOT]|This model with the help of the ultrasonic sensors and other components help in detecting the amount or height of the waste accumulated in the dustbin,hence helps in early detection and dumping of the wastes before it overflows.|1. Aurdino 101 X 1 |https://youtu.be/gvMnWKEsWWs|Laxmi Kulloli-254|
 ||||                                                                   2.Seeed base shield V2 X 1
 ||||                                                                  3.Arduino Wifi Shield 101 X 1
