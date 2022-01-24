@@ -20,7 +20,19 @@ ASSIGN WEIGHTS TO THE OBJECTIVES
 # 5.1 JUSTIFICATION FOR SCORES GIVEN
 |Design No|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
-|1|Public Use|
- | |Different Compartments|
-  || Aesthetic|
- ||  Fully Automated|
+|1|Public Use|10| Compact|
+ | |Different Compartments|9|Small Compartments|
+  || Aesthetic|2|
+ ||  Fully Automated|14|
+|2|Public Use|10|Compact and Portable|
+ | |Different Compartments|18|Well defined compartments|
+  || Aesthetic|2|Looks good compared to datum|
+ ||  Fully Automated|14|Compeletely Automatic|
+|3|Public Use|Datum|
+ | |Different Compartments|Datum|
+  || Aesthetic|Datum|
+ ||  Fully Automated|Datum|
+|4|Public Use|5|Bigger in Size|
+ | |Different Compartments|18|Well Defined Compartments|
+  || Aesthetic|2|Looks good when compared to datum|
+ ||  Fully Automated|14|Completely Automatic|
